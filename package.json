@@ -17,18 +17,18 @@
         "test:watch": "vitest --watch"
     },
     "devDependencies": {
-        "@tailwindcss/vite": "^4.1.18",
-        "@types/node": "^25.6.0",
-        "@vitejs/plugin-vue": "^6.0.3",
-        "@vitest/ui": "^4.0.16",
-        "galaxy-charts": "^0.1.10",
+        "@tailwindcss/vite": "^4.3.3",
+        "@types/node": "^26.6.5",
+        "@vitejs/plugin-vue": "^6.0.10",
+        "@vitest/ui": "^5.0.5",
+        "galaxy-charts": "^0.1.19",
         "galaxy-charts-xml-parser": "^1.0.3",
-        "happy-dom": "^20.0.11",
-        "prettier": "^3.7.4",
-        "tailwindcss": "^4.1.18",
+        "happy-dom": "^21.0.3",
+        "prettier": "^3.9.10",
+        "tailwindcss": "^4.3.3",
         "typescript": "^6.0.3",
-        "vite": "^8.0.10",
-        "vitest": "^4.0.16",
-        "vue": "^3.5.26"
+        "vite": "^8.3.4",
+        "vitest": "^5.0.5",
+        "vue": "^3.5.44"
     }
 }
