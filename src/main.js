@@ -18,7 +18,7 @@ async function main() {
      * or working with mock services.
      */
     if (import.meta.env.DEV) {
-        // Dynamically import the XML parser utility, used for parsing visualization configurations
+        // Dynamically import the XML parser utility, used for parsing plugin configurations
         const { parseXML } = await import("galaxy-charts-xml-parser");
 
         // Determine page url in dev environment, `window.location` is not available in production
@@ -28,15 +28,15 @@ async function main() {
         const dataIncoming = {
             // Default root of server
             root: "/",
-            // Visualization details
+            // Plugin details
             visualization_config: {
                 // Placeholder for dataset ID
                 dataset_id: pageUrl.searchParams.get("dataset_id") || process.env.dataset_id || "__test__",
-                // Placeholder for additional visualization settings
+                // Placeholder for additional plugin settings
                 settings: {},
             },
-            // Parse and load the visualization XML configuration
-            visualization_plugin: await parseXML("MY_VISUALIZATION.xml"),
+            // Parse and load the plugin XML configuration
+            visualization_plugin: await parseXML("MY_PLUGIN.xml"),
         };
 
         // Find the root app element and attach the mock data as a JSON string to its data-incoming attribute

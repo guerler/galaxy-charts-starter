@@ -33,11 +33,9 @@ watch(
             <h1 class="text-2xl font-bold mb-4">Welcome to the Galaxy Charts Starter!</h1>
             <p class="text-lg mb-6">Initialization Complete!</p>
             <p class="mb-6">
-                Begin creating your visualization in <code class="bg-gray-700 p-1 rounded">src/Plugin.vue</code>.
+                Begin creating your plugin in <code class="bg-gray-700 p-1 rounded">src/Plugin.vue</code>.
             </p>
-            <p class="mb-6">
-                Configure your XML in <code class="bg-gray-700 p-1 rounded">public/MY_VISUALIZATION.xml</code>.
-            </p>
+            <p class="mb-6">Configure your XML in <code class="bg-gray-700 p-1 rounded">public/MY_PLUGIN.xml</code>.</p>
             <p class="mb-6">
                 Provide local runtime settings in <code class="bg-gray-700 p-1 rounded">src/main.js</code>.
             </p>

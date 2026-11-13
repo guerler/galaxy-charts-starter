@@ -1,16 +1,16 @@
 # <img src="https://cdn.jsdelivr.net/gh/galaxyproject/galaxy-charts/docs/public/galaxy-charts.svg" alt="Galaxy Charts Logo" width="24" /> Galaxy Charts Starter
 
-This is a starter template for building custom visualizations using [Galaxy Charts](https://charts.galaxyproject.org), a modern framework for Galaxy visualization development.
+This is a starter template for building custom plugins using [Galaxy Charts](https://charts.galaxyproject.org), a modern framework for Galaxy browser plugin development.
 
 The starter template uses [Vue 3](https://vuejs.org/) and [Vite](https://vitejs.dev/) and includes the optional [Galaxy Charts UI](https://github.com/galaxyproject/galaxy-charts) package for rapid development.
 
-Use this repository as a starting point for Galaxy visualization plugins.
+Use this repository as a starting point for Galaxy browser plugins.
 
 ---
 
 ## 🚀 Quick Start
 
-1. **Create your visualization project** using this template:
+1. **Create your plugin project** using this template:
 
     ```bash
     npx degit guerler/galaxy-charts-starter my-viz
