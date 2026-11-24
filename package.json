@@ -1,6 +1,9 @@
 {
     "name": "galaxy-charts-starter",
     "version": "0.0.0",
+    "keywords": [
+        "galaxy-browser-plugin"
+    ],
     "type": "module",
     "license": "MIT",
     "files": [
